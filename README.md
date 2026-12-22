@@ -1,107 +1,49 @@
-# Abdul Arsath
+# Abdul Arsath T
 
-CSE Graduate | Full-Stack Developer | React | Node.js | Express | MongoDB | Python | AI/ML
+**IT Support Technician / Help Desk • Junior Full Stack Developer (React.js & Node.js)**
+Sharjah, UAE · Available to join immediately · Languages: Tamil, English
 
-I’m a Computer Science Engineering graduate with a focus on building practical web applications and learning modern full-stack development. I enjoy creating responsive interfaces, building backend APIs, and connecting them with real data and deployment workflows.
-
-## About Me
-
-I’m a fresher targeting Full-Stack Developer, Frontend Developer, and Software Engineer roles. My projects focus on:
-
-- React and frontend application development
-- Node.js and Express backend APIs
-- MongoDB and data-driven application logic
-- Responsive UI design and user experience
-- Python and AI/ML basics
-- Generative AI and LLM exposure
+Computer Science Engineering graduate (Anna University, 2026) based in Sharjah, UAE. I combine hands-on IT support skills — Windows installation and drivers, printer/scanner setup, software installation, networking basics (IP, DNS, DHCP, Wi-Fi), LAN cable crimping, Outlook/email setup and Active Directory account tasks — with full-stack web development in React.js, Node.js, Express.js and MongoDB.
 
 ## Skills
 
-### Frontend
-- React.js
-- JavaScript
-- HTML5
-- CSS3
-- Responsive Design
-- Tailwind CSS
+**IT Support:** Windows installation and drivers · Printer/scanner setup · Software installation · Networking basics (IP, DNS, DHCP, Wi-Fi) · LAN cable crimping · Outlook/email setup · Active Directory user accounts and password reset
 
-### Backend
-- Node.js
-- Express.js
-- REST APIs
-- MongoDB
+**Frontend:** React.js · Vite · Tailwind CSS · HTML5 · CSS3 · JavaScript (ES6+) · Responsive design
 
-### Programming
-- Python
-- SQL basics
+**Backend:** Node.js · Express.js · REST APIs · MongoDB · Python · Flask · Firebase Auth · Razorpay
 
-### AI / ML
-- Python-based ML workflows
-- Hugging Face Transformers
-- NLP basics
-- Generative AI exposure
+**AI / ML:** scikit-learn · Random Forest · LSTM · Gemini · Hugging Face · Prompt engineering
 
-## Featured Projects
+**Tools & deployment:** Git · GitHub · Vercel · Render
 
-### Styley E-Commerce Website
-Full-stack e-commerce app with product browsing, shopping cart, Firebase auth, admin product uploads, and checkout flow.
-- React
-- Node.js
-- Express
-- MongoDB
-- Firebase
-- Razorpay
+## Featured projects
 
-### Blog Project Starter
-Full-stack blog application with user authentication, public blog feed, admin post creation, and portfolio-style interface.
-- React
-- Node.js
-- Express
-- MongoDB
-- Firebase
-- Tailwind CSS
+### [Styley E-Commerce Website](https://github.com/aarsath/Styley_e_commerce_website)
+MERN-stack e-commerce store with product search, cart, checkout, admin panel, Firebase login and Razorpay payments. Built with React.js, Vite, Tailwind CSS, Node.js, Express.js and MongoDB.
 
-### Student Manager
-MongoDB CRUD application for managing student records using React and Express with MongoDB.
-- React
-- Vite
-- Node.js
-- Express
-- MongoDB
+### [AI Stock Analysis and Recommendation Chatbot](https://github.com/aarsath/stock-recommetation-chatbot)
+AI-powered stock analysis and chatbot that provides Buy/Sell/Hold recommendations by budget and risk level, using Flask, Random Forest, LSTM and Gemini. Live demo: https://stock-recommetation-chatbot.vercel.app
 
-### AI-Powered Text Summarizer
-AI-powered text summarization project built with Hugging Face Transformers and BART.
-- Python
-- Hugging Face Transformers
-- BART
-- Google Colab
-- PyTorch
+### [Personal Portfolio](https://github.com/aarsath/personal_portfolio)
+Portfolio website built with React.js. Live site: https://proto-drab.vercel.app
 
-### Actdoto
-Todo application with signup, sign-in, and dashboard pages built using React Router and Tailwind CSS.
-- React
-- React Router
-- Tailwind CSS
+### [AI-Powered Text Summarizer](https://github.com/aarsath/AI-Powered-Text-Summarizer)
+Python project using Hugging Face Transformers (BART) to summarise long articles, notes and documents.
 
-## Current Learning
+## Education
+- B.E. Computer Science Engineering — Anna University, 2026 (CGPA 7.78)
+- Diploma in Computer Engineering — DOTE, 2023 (79%)
 
-- Advanced React patterns
-- Full-stack application architecture
-- Express API design
-- MongoDB best practices
-- Deployment and hosting workflows
-- Generative AI and practical AI product ideas
+## Certifications
+- Full Stack Developer with AI — Error Makes Clever Academy
+- Generative AI in Action — IBM SkillsBuild
+- RPA Foundation — UiPath
 
-## Portfolio
-
-- Portfolio: https://proto-drab.vercel.app/
-
-## Connect
-
-- LinkedIn: https://linkedin.com/in/abdul-arsath-t-9329192a2
-- GitHub: https://github.com/aarsath
+## Contact
 - Email: abdularsath79@gmail.com
+- LinkedIn: https://www.linkedin.com/in/abdularsath/
+- Portfolio: https://proto-drab.vercel.app
+- GitHub: https://github.com/aarsath
 
-## Open to Opportunities
-
-I am open to internship, fresher, frontend, and full-stack development opportunities where I can contribute, learn, and build meaningful products.
+Open to entry-level IT Support, Help Desk and Junior Full Stack Developer opportunities in the UAE.
